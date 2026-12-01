@@ -1,0 +1,10 @@
+{
+  "description": "Explore a cinematic 3D ghost pirate ship on a moonlit Halloween sea, orbiting the vessel and firing ghostly broadsides for an immersive interactive experience.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
